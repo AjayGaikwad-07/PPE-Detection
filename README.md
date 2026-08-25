@@ -6,7 +6,7 @@
 
 Real-time personal protective equipment detection with instant safety alerts.
 
-## Key Features
+## Key Features...
 
 - Real-time PPE detection using YOLOv11
 - Site-specific safety requirements
